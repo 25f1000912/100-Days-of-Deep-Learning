@@ -26,3 +26,6 @@ datasets/
 
 # Environment variables
 .env
+
+# PyTorch Lightning logs and checkpoints
+lightning_logs/
